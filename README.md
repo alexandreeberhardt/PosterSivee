@@ -1,54 +1,25 @@
-# Remotion video
+# Poster Sivee
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+![Poster](out/poster.png)
 
-Welcome to your Remotion project!
+A promotional poster for [sivee.pro](https://www.sivee.pro), built with [Remotion](https://www.remotion.dev/).
 
-## Commands
+## Getting Started
 
-**Install Dependencies**
+**Install dependencies**
 
 ```console
 npm i
 ```
 
-**Start Preview**
+**Preview in Remotion Studio**
 
 ```console
 npm run dev
 ```
 
-**Render video**
+**Build the poster**
 
 ```console
-npx remotion render
+npx remotion still Poster out/poster.png --image-format=png
 ```
-
-**Upgrade Remotion**
-
-```console
-npx remotion upgrade
-```
-
-## Docs
-
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
-
-## Help
-
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
